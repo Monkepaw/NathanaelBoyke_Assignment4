@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e98e6c82065a42b48734cae4ae2be4b9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e98e6c82065a42b48734cae4ae2be4b9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e98e6c82065a42b48734cae4ae2be4b9 = L.map(
+                "map_e98e6c82065a42b48734cae4ae2be4b9",
+                {
+                    center: [7.393611111111102, 3.89755555555555],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6dc92e4e09d3a08644c1b8a88cd2f536 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6dc92e4e09d3a08644c1b8a88cd2f536.addTo(map_e98e6c82065a42b48734cae4ae2be4b9);
+        
+    
+            var marker_f7e19f5dd27c1febd5b059ca36560b25 = L.marker(
+                [7.35583333333332, 3.88916666666666],
+                {
+}
+            ).addTo(map_e98e6c82065a42b48734cae4ae2be4b9);
+        
+    
+            var icon_b2ed7c72ad31067946ca70d8aee2baaf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e2b8523a6c6cee2a4e92b4ce0297f344 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa12223cdae1af36d2cf777c2a51b1d9 = $(`<div id="html_fa12223cdae1af36d2cf777c2a51b1d9" style="width: 100.0%; height: 100.0%;">Susceptibility: Low<br>Slope: 64.12<br>Rainfall: 89.11</div>`)[0];
+                popup_e2b8523a6c6cee2a4e92b4ce0297f344.setContent(html_fa12223cdae1af36d2cf777c2a51b1d9);
+            
+        
+
+        marker_f7e19f5dd27c1febd5b059ca36560b25.bindPopup(popup_e2b8523a6c6cee2a4e92b4ce0297f344)
+        ;
+
+        
+    
+    
+            marker_f7e19f5dd27c1febd5b059ca36560b25.bindTooltip(
+                `<div>
+                     Klik untuk info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f7e19f5dd27c1febd5b059ca36560b25.setIcon(icon_b2ed7c72ad31067946ca70d8aee2baaf);
+            
+    
+            var marker_02deb78faa918f12fe6dbc8b72e74925 = L.marker(
+                [7.41416666666666, 3.92416666666666],
+                {
+}
+            ).addTo(map_e98e6c82065a42b48734cae4ae2be4b9);
+        
+    
+            var icon_2f3a86ffa6fd70b5ea9160f4e39b4919 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e75bfe73117309f0b38fa23df8806149 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91a041be0032b3aca8578f970f686ecb = $(`<div id="html_91a041be0032b3aca8578f970f686ecb" style="width: 100.0%; height: 100.0%;">Susceptibility: High<br>Slope: 36.87<br>Rainfall: 73.97</div>`)[0];
+                popup_e75bfe73117309f0b38fa23df8806149.setContent(html_91a041be0032b3aca8578f970f686ecb);
+            
+        
+
+        marker_02deb78faa918f12fe6dbc8b72e74925.bindPopup(popup_e75bfe73117309f0b38fa23df8806149)
+        ;
+
+        
+    
+    
+            marker_02deb78faa918f12fe6dbc8b72e74925.bindTooltip(
+                `<div>
+                     Klik untuk info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_02deb78faa918f12fe6dbc8b72e74925.setIcon(icon_2f3a86ffa6fd70b5ea9160f4e39b4919);
+            
+    
+            var marker_2fbc516fbd0bced3bd96b90d033b911b = L.marker(
+                [7.4136111111111, 3.93305555555555],
+                {
+}
+            ).addTo(map_e98e6c82065a42b48734cae4ae2be4b9);
+        
+    
+            var icon_7aecc00e8b57e82cf38aa43669780304 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e3df2b5b05aa91bb23ec312abb6266d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1997aace5f2070d59b896e70ee89242f = $(`<div id="html_1997aace5f2070d59b896e70ee89242f" style="width: 100.0%; height: 100.0%;">Susceptibility: Low<br>Slope: 60.98<br>Rainfall: 72.20</div>`)[0];
+                popup_e3df2b5b05aa91bb23ec312abb6266d4.setContent(html_1997aace5f2070d59b896e70ee89242f);
+            
+        
+
+        marker_2fbc516fbd0bced3bd96b90d033b911b.bindPopup(popup_e3df2b5b05aa91bb23ec312abb6266d4)
+        ;
+
+        
+    
+    
+            marker_2fbc516fbd0bced3bd96b90d033b911b.bindTooltip(
+                `<div>
+                     Klik untuk info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2fbc516fbd0bced3bd96b90d033b911b.setIcon(icon_7aecc00e8b57e82cf38aa43669780304);
+            
+    
+            var marker_00f8d0c2dfb0504b6923e42334520337 = L.marker(
+                [7.41527777777777, 3.86833333333333],
+                {
+}
+            ).addTo(map_e98e6c82065a42b48734cae4ae2be4b9);
+        
+    
+            var icon_f2636072821507731dc0a079dbe89e24 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_95e10bcea4936a7a2794e4a09ab6db80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a655a23e31f058859b519a64c0dc9a76 = $(`<div id="html_a655a23e31f058859b519a64c0dc9a76" style="width: 100.0%; height: 100.0%;">Susceptibility: Moderate<br>Slope: 72.27<br>Rainfall: 89.11</div>`)[0];
+                popup_95e10bcea4936a7a2794e4a09ab6db80.setContent(html_a655a23e31f058859b519a64c0dc9a76);
+            
+        
+
+        marker_00f8d0c2dfb0504b6923e42334520337.bindPopup(popup_95e10bcea4936a7a2794e4a09ab6db80)
+        ;
+
+        
+    
+    
+            marker_00f8d0c2dfb0504b6923e42334520337.bindTooltip(
+                `<div>
+                     Klik untuk info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_00f8d0c2dfb0504b6923e42334520337.setIcon(icon_f2636072821507731dc0a079dbe89e24);
+            
+    
+            var marker_8a370e663db25f60fc6e381fcb062978 = L.marker(
+                [7.36916666666666, 3.87305555555555],
+                {
+}
+            ).addTo(map_e98e6c82065a42b48734cae4ae2be4b9);
+        
+    
+            var icon_43b8e9341cbe3006380eedc56c4ecd88 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b0594044976577398463832bdfa10041 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f42fec0448d9f612b777aa1d02097d22 = $(`<div id="html_f42fec0448d9f612b777aa1d02097d22" style="width: 100.0%; height: 100.0%;">Susceptibility: Low<br>Slope: 42.03<br>Rainfall: 64.79</div>`)[0];
+                popup_b0594044976577398463832bdfa10041.setContent(html_f42fec0448d9f612b777aa1d02097d22);
+            
+        
+
+        marker_8a370e663db25f60fc6e381fcb062978.bindPopup(popup_b0594044976577398463832bdfa10041)
+        ;
+
+        
+    
+    
+            marker_8a370e663db25f60fc6e381fcb062978.bindTooltip(
+                `<div>
+                     Klik untuk info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8a370e663db25f60fc6e381fcb062978.setIcon(icon_43b8e9341cbe3006380eedc56c4ecd88);
+            
+</script>
+</html>
